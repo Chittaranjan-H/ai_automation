@@ -1,0 +1,1 @@
+C is a programming language. Pointers in C store memory addresses, while arrays store multiple values of the same type.
